@@ -92,7 +92,19 @@
   </script>
 
   <!-- ===== SECURITI-FORM-CONSENT: paste the Consent Collection Code here (Session 3), immediately before </body> ===== -->
-
+<script src='https://cdn-prod.securiti.ai/consent/form-consent-sdk.js'></script>
+<script>
+window.addEventListener('load', function() {
+    FormConsentSDK.initialize({
+        codeGenMetadata:{"formPropertyId":"9","formSelector":"[name*=\"newsletter-form\"]","subjectIdentifiers":[{"name":"email","selector":"[name = \"email\"]","isPrimary":true}],"consentIdentifiers":[{"type":"checkbox","name":"consent_marketing","selector":"[name = \"consent_marketing\"]","propertyId":1417,"consentValue":"checked"},{"type":"checkbox","name":"consent_product_updates","selector":"[name = \"consent_product_updates\"]","propertyId":1418,"consentValue":"checked"}],"consentTrigger":{"action":"submit","selector":"[name = \"subscribe_btn\"]"}},
+        url: 'https://app.securiti.ai/privaci/v1/',
+        cmpQuill:'2af2c141-5eb0-4d6d-9068-baadcab961a8',
+        orgId:'1',
+        onConsentSuccess: null,
+        onConsentFailure: null
+    })
+})
+</script>
   <!-- ===== END SECURITI-FORM-CONSENT ===== -->
 </body>
 </html>
