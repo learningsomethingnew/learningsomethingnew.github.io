@@ -43,39 +43,12 @@
       <h1>Privacy Notice</h1>
       <p>Session 2 lab: embed your published Securiti privacy notice below.</p>
 
-      <!-- ===== SECURITI-PRIVACY-NOTICE =====
-           1. In Privacy Notice Management, More (⋮) > Copy Embedded Link.
-           2. Replace PASTE_EMBEDDED_LINK_HERE with the URL only. Since 1.152 the copy
-              may give you <iframe src="..."> code: paste just the value inside src="...".
-           3. Add your site origin under the notice's General Settings > Embeddable Domains
-              (full URL with https://, e.g. https://yourname.github.io), then REPUBLISH the notice.
-           4. (H2.7 stretch, section anchor links) add directly after the iframe:
-              <script src="https://EMBED-ORIGIN/static/embed-notice/js/noticeEmbed.js" async></script>
-              EMBED-ORIGIN = scheme + host of your embedded link, no path.
-      -->
+      <!-- ===== SECURITI-PRIVACY-NOTICE ===== -->
       <iframe id="privacy-notice-frame"
-              src="about:blank"
-              data-notice-src="https://privacy-central.securiti.ai/notice-embed/db361e58-2cbc-472b-bcc8-6460cd4dd60e"
+              src="https://privacy-central.securiti.ai/notice-embed/db361e58-2cbc-472b-bcc8-6460cd4dd60e"
               title="Privacy notice"
-              style="width:100%; min-height:600px; border:0;"></iframe>
-      <script>
-        (function () {
-          var f = document.getElementById('privacy-notice-frame');
-          var src = f.getAttribute('data-notice-src');
-          src = (src || '').trim();
-          if (src.indexOf('http') === 0) { f.src = src; }
-          else { f.insertAdjacentHTML('afterend', '<p class="notice">No privacy notice embedded yet.</p>'); f.style.display = 'none'; }
-        })();
-
-        // Auto-resize: Securiti's notice iframe posts { type: 'IFRAME_CONTENT_SIZE', payload: { height } }
-        // (see "Creating a privacy notice using a wizard" > deployment). Verify against your release.
-        window.addEventListener('message', function (event) {
-          var d = event.data;
-          if (d && d.type === 'IFRAME_CONTENT_SIZE' && d.payload && d.payload.height) {
-            document.getElementById('privacy-notice-frame').style.height = d.payload.height + 'px';
-          }
-        });
-      </script>
+              style="border:none;width:100%;height:800px;"></iframe>
+      <script src="https://privacy-central.securiti.ai/static/embed-notice/js/noticeEmbed.js" async></script>
       <!-- ===== END SECURITI-PRIVACY-NOTICE ===== -->
 
       <h2>Your privacy choices</h2>
