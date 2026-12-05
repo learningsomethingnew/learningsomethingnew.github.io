@@ -6,9 +6,6 @@
   <title>Privacy | Harbor &amp; Pine Coffee Co.</title>
   <link rel="stylesheet" href="assets/css/site.css">
 
-  <!-- Site analytics -->
-  <script src="assets/js/analytics.js"></script>
-
   <!-- ===== SECURITI-COOKIE-BANNER: paste the Securiti consent code here ===== -->
   <script type="text/javascript" src="https://cdn-prod.securiti.ai/consent/auto_blocking/ed91c418-0537-4d55-90cb-bcb3c584dd65/cc936dca-27c2-453c-add4-f5ae3de1514c.js"></script>
 <!-- After adding this script, call setConsentBannerParams({uuid: <unique id> }) to set unique ID for a customer.  -->
@@ -27,6 +24,8 @@
 </script>
 
   <!-- ===== END SECURITI-COOKIE-BANNER ===== -->
+  <!-- Site analytics -->
+  <script src="assets/js/analytics.js"></script>
 </head>
 <body>
   <header class="site-header">
@@ -81,7 +80,7 @@
 
       <h2>Your privacy choices</h2>
       <ul>
-        <li><button class="cmp-revoke-consent linklike" onclick="if (typeof showConsentPreferencesPopup === 'function') { showConsentPreferencesPopup(); } else { alert('Cookie banner not deployed yet.'); }">Manage cookie preferences</button></li>
+        <li><button class="cookie-prefs linklike" onclick="if (typeof showConsentPreferencesPopup === 'function') { showConsentPreferencesPopup(); } else { alert('Cookie banner not deployed yet.'); }">Manage cookie preferences</button></li>
         <li><a id="privacy-center-link-body" href="#">Visit our Privacy Center</a> to submit a data request or manage email preferences (Session 3).</li>
       </ul>
     </section>
@@ -91,7 +90,7 @@
     <p>&copy; Harbor &amp; Pine Coffee Co. (fictional)</p>
     <p>
       <a href="privacy.html">Privacy Notice</a> ·
-      <button class="cmp-revoke-consent linklike" onclick="if (typeof showConsentPreferencesPopup === 'function') { showConsentPreferencesPopup(); } else { alert('Cookie banner not deployed yet.'); }">Cookie Preferences</button>
+      <button class="cookie-prefs linklike" onclick="if (typeof showConsentPreferencesPopup === 'function') { showConsentPreferencesPopup(); } else { alert('Cookie banner not deployed yet.'); }">Cookie Preferences</button>
       · <a id="privacy-center-link" href="#">Privacy Center</a>
     </p>
   </footer>
